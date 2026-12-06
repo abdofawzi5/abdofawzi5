@@ -52,7 +52,7 @@ I build **scalable, reliable products** and help teams ship faster with **clean 
 ## 🧠 Community
 
 ### Geek Developers
-I'm part of building a developer community focused on sharing practical engineering knowledge, mentorship, and talks.
+I help build **Geek Developers**, a community where engineers learn from each other through hands-on talks, mentorship, and practical knowledge drawn from real production work.
 
 ---
 
