@@ -51,8 +51,8 @@ I build **scalable, reliable products** and help teams ship faster with **clean 
 
 ## 🧠 Community
 
-### Geek Developers
-I help build **Geek Developers**, a community where engineers learn from each other through hands-on talks, mentorship, and practical knowledge drawn from real production work.
+### [Geek Developers](https://www.thegeekdevelopers.com/)
+I help build **[Geek Developers](https://www.thegeekdevelopers.com/)**, a community for developers who learn from real work. We run **online events** where engineers share what they built and what they learned, and publish **tech videos** with practical walkthroughs and real stories from people building software.
 
 ---
 
