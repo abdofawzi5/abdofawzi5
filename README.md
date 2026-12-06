@@ -4,7 +4,6 @@
 
 I build **scalable, reliable products** and help teams ship faster with **clean architecture, strong processes, and measurable performance wins**.
 
-- 🏭 Stabilized a factory-operations platform serving **10M+ requests/day**, taking outages from a couple per month to **zero for 12+ months**.
 - 🤖 Building **AI automation on production data**, including an **MCP server** that gives an AI assistant accurate access to platform data.
 
 ---
@@ -52,7 +51,7 @@ I build **scalable, reliable products** and help teams ship faster with **clean 
 ## 🧠 Community
 
 ### [Geek Developers](https://www.thegeekdevelopers.com/)
-I help build **[Geek Developers](https://www.thegeekdevelopers.com/)**, a community for developers who learn from real work. We run **online events** where engineers share what they built and what they learned, and publish **tech videos** with practical walkthroughs and real stories from people building software.
+**Founder of [Geek Developers](https://www.thegeekdevelopers.com/)**, a community for developers who learn from real work. We run **online events** where engineers share what they built and what they learned, and publish **tech videos** with practical walkthroughs and real stories from people building software.
 
 ---
 
