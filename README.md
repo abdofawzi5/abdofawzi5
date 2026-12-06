@@ -2,13 +2,9 @@
 
 **Hands-on Tech Lead | Full-Stack Architecture, Cloud Infrastructure & AI Automation**
 
-📍 Cairo, Egypt · 🛠️ 10+ years building and operating production systems · 👥 Led teams of up to 10 engineers
+I build **scalable, reliable products** and help teams ship faster with **clean architecture, strong processes, and measurable performance wins**.
 
-I build **scalable, reliable products** and help teams ship faster with **clean architecture, strong processes, and measurable performance wins**, across manufacturing, fintech, transportation, and SaaS.
-
-- 🔭 Currently a **Senior Software Engineer at SAQAYA**, architecting V2 of a production platform for the Baltic Exchange (London) to remove V1's performance and scalability bottlenecks.
 - 🏭 Stabilized a factory-operations platform serving **10M+ requests/day**, taking outages from a couple per month to **zero for 12+ months**.
-- 🧪 Raised test coverage from **0% to 85%** and moved the team to **weekly deployments**.
 - 🤖 Building **AI automation on production data**, including an **MCP server** that gives an AI assistant accurate access to platform data.
 
 ---
@@ -17,7 +13,6 @@ I build **scalable, reliable products** and help teams ship faster with **clean 
 
 **Backend**<br/>
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
@@ -54,41 +49,6 @@ I build **scalable, reliable products** and help teams ship faster with **clean 
 
 ---
 
-## 💼 Experience highlights
-
-**Senior Software Engineer · SAQAYA** · _Oct 2026 to present_
-- Maintaining and enhancing a production platform for the Baltic Exchange (London).
-- Diagnosed V1's performance and scalability bottlenecks and am architecting V2 for scalability, reliability, and maintainability.
-
-**Tech Lead · INDOS (GarmentIO)** · _Jun 2024 to Sep 2026_
-<br/>_Smart manufacturing platform giving apparel factories real-time control over production, quality, maintenance, warehousing, and planning._
-- Led a team of 10 engineers (frontend, backend, QA, and AI) and managed delivery with external vendors.
-- Stabilized and restructured a Node.js / Express / MongoDB / React platform handling **10M+ requests/day**: **zero outages for 12+ months**.
-- Designed event-driven, asynchronous workflows with RabbitMQ and Redis to handle peak load without cascading failures.
-- Ran hybrid cloud and customer on-prem deployments with Kubernetes, Docker, Terraform, Azure, and GCP.
-- Introduced a full test cycle and stronger CI/CD, code review, and Datadog monitoring: coverage **0% → 85%**, **weekly deployments**.
-- Built an MCP server giving an AI assistant accurate access to platform data.
-
-**Team Lead · XPay** · _Nov 2021 to Jun 2024_
-<br/>_Fintech platform that helps businesses and communities accept and manage digital payments._
-- Managed a team of 5 developers from planning through delivery and release.
-- Led delivery of an event and ticketing platform: organizations, venues, publishing, registration, purchasing, and QR-code ticket generation and validation.
-- Designed role-based access control for organization admins, venue managers, and ushers.
-- Delivered Python/Django APIs, React features, CI/CD, and AWS/GCP deployments on PostgreSQL and Docker.
-
-**Senior Software Engineer · Andela** · _Mar 2019 to Oct 2021_
-- Delivered production software for Sonder, Fundera, and Bricklane across Python, Ruby, React, PostgreSQL, MySQL, and RabbitMQ.
-- Mentored engineers and strengthened teams through code reviews and knowledge sharing.
-
-**Senior Software Engineer · Eazy Mobility (Tawseela)** · _Jan 2017 to Feb 2019_
-- Built Ruby on Rails services and React/Angular modules for public-transport operations, with PostGIS, RabbitMQ, Redis, and Sidekiq.
-- Managed Dockerized AWS EC2 and Nginx production infrastructure at **99.9% availability**.
-
-**Full Stack Developer · Poultry Sync** · _Jul 2015 to Dec 2016_
-- Built Python/Django features digitizing poultry-production data and owned Linux deployment and production support.
-
----
-
 ## 🧠 Community
 
 ### Geek Developers
@@ -96,23 +56,16 @@ I'm part of building a developer community focused on sharing practical engineer
 
 ---
 
-## 🎓 Education & languages
-
-- **B.Sc. Computer and Information Sciences**, Cairo University (2011 to 2015)
-- 🗣️ Arabic (native) · English (advanced professional) · Italian (intermediate)
-
----
-
-## 🤝 Let's connect
+## 🤝 Let's build together
 
 <p align="left">
   <a href="mailto:abdofawzi5@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email" width="40" height="40" />
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="40" height="40" />
   </a>
   <a href="https://www.linkedin.com/in/abdofawzi5/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" width="40" height="40" />
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40" />
   </a>
   <a href="https://github.com/abdofawzi5" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.icons8.com/fluency/48/000000/github.png" alt="GitHub" width="40" height="40" />
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" />
   </a>
 </p>
