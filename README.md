@@ -59,13 +59,5 @@ I'm part of building a developer community focused on sharing practical engineer
 ## 🤝 Let's build together
 
 <p align="left">
-  <a href="mailto:abdofawzi5@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="40" height="40" />
-  </a>
-  <a href="https://www.linkedin.com/in/abdofawzi5/" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40" />
-  </a>
-  <a href="https://github.com/abdofawzi5" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" />
-  </a>
+  <a href="mailto:abdofawzi5@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="40" height="40" /></a>&nbsp;<a href="https://www.linkedin.com/in/abdofawzi5/" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40" /></a>&nbsp;<a href="https://github.com/abdofawzi5" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" /></a>
 </p>
