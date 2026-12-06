@@ -4,8 +4,6 @@
 
 I build **scalable, reliable products** and help teams ship faster with **clean architecture, strong processes, and measurable performance wins**.
 
-- 🤖 Building **AI automation on production data**, including an **MCP server** that gives an AI assistant accurate access to platform data.
-
 ---
 
 ## 🧰 Tech stack
